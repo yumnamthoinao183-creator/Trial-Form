@@ -1,0 +1,184 @@
+<html>
+	<head>
+		<title>form</title>
+	</head>
+		<style>
+		Table{
+			width: 700px;
+			background-color: red;
+			margin: auto;
+			padding: 10px;
+		}
+		td{
+			padding: 10px;
+			color: white;
+			font:weight;
+			vertical:align: top;
+		}
+		</style>
+	<body>
+		<form>
+			<table style="border:2px dashed black; border-collapse:collapse;" >
+				<tr>
+					<th colspan="2" style="font-color: #00FFFF; font-size: 28px; text-align: center" ><u>Student Registration Form Using Table in HTML</u></th>
+				</tr>
+				<tr>
+					<td>
+						<table>
+							<tr>
+								<td><label for="name">First Name:</label></td>
+								<td><input type="name" id="name" placeholder="Ghanendra">(Max 50 Character Allowed)</td>
+							</tr>
+							<tr>
+								<td><label for="last">Last Name:</label></td>
+								<td><input type="name" id="last" placeholder="Yadev">(Max 50 Character Allowed)</td>
+							</tr>
+							<tr>
+								<td><label for="mail">Email:</label></td>
+								<td><input type="email" id="mail" placeholder="hghanendra@gmail.com"></td>
+							</tr>
+							<tr>
+								<td><label for="mbile">Mobile Number:</label></td>
+								<td><input type="Number" id="mbile" placeholder="9856******">
+								(10 digits allowed)</td>
+							</tr>
+							<tr>
+								<td>
+									<label>Gender</label>
+								</td>
+								<td>
+									<input type="radio" id="male" name="gender">
+									<label for="male">Male</label>
+
+									<input type="radio" id="female" name="gender">
+									<label for="female">Female</label>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<label>Date of Birth:</label>
+								</td>
+								<td>
+									<select name="day">
+									<option>Day</option>
+									<option>Mon</option>
+									<option>Tue</option>
+									<option>wed</option>
+									<option>Thu</option>
+									<option>Fri</option>
+									<option>Sat</option>
+									<option>Sun</option>
+									</select>
+									
+									<select name="Month">
+									<option>Month</option>
+									<option>Jan</option>
+									<option>Feb</option>
+									<option>Mar</option>
+									<option>Apr</option>
+									<option>May</option>
+									<option>Jun</option>
+									<option>Jul</option>
+									</select> 
+									
+									<select name="Year">
+									<option>Year</option>
+									<option>2012</option>
+									<option>2013</option>
+									<option>2014</option>
+									<option>2015</option>
+									<option>2016</option>
+									<option>2017</option>
+									</select>
+								</td>
+							</tr>	
+							<tr>
+								<td>Address</td>
+								<td> <textarea rows="6" cols="40"></textarea> </td>
+							</tr>
+							<tr>
+								<td><label for="city">City:</label></td>
+								<td><input type="city" id="city" placeholder="Banglore">(Max 50 Character Allowed)</td>
+							</tr>
+							<tr>
+								<td><label for="pincode">Pin code:</label></td>
+								<td><input type="pincode" id="pincode" placeholder="560068">(Max 6 Number Allowed)</td>
+							</tr>
+							<tr>
+								<td><label for="state">State:</label></td>
+								<td><input type="state" id="state" placeholder="Karnataka">(Max 50 Character Allowed)</td>
+							</tr>
+							<tr>
+								<td><label for="country">Country:</label></td>
+								<td><input type="country" id="country" placeholder="India"></td>
+							</tr>
+							<tr>
+								<td><label>Hobbies:</label></td>
+								<td><input  type="checkbox" id="drawing" name="Hobbies">
+								<label for="drawing">Drawing</label>
+								<input  type="checkbox" id="Singing" name="Hobbies">
+								<label for="Singing">Singing</label>
+								<input  type="checkbox" id="Dancing" name="Hobbies">
+								<label for="Dancing">Dancing</label>
+								<input  type="checkbox" id="Skething" name="Hobbies">
+								<label for="Skething">Skething</label><br>
+								<input  type="checkbox" id="Others" name="Hobbies">
+								<label for="Hobbies">Hobbies</label>
+								<input type="text" id="ex" placeholder="Ex-Teaching">
+								(Max 50 Character Allowed)
+								</td>
+							</tr>
+							<tr>
+								<td>
+									Qualification
+								</td>
+								<td>
+									<input type="checkbox" id="HS" name="qualification">
+									<label for="HS">High School (10th)</label><br>
+									<input type="checkbox" id="HrS" name="qualification">
+									<label for="HrS">Higher School (12th)</label><br>
+									<input type="checkbox" id="graduat" name="qualification">
+									<label for="graduat">Graduation(Bachelor)s</label><br>
+									<input type="checkbox" id="pg" name="qualification">
+									<label for="pg">Post Graduation(Master)</label><br>
+									<input type="checkbox" id="phd" name="qualification">
+									<label for="phd">Phd</label><br>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									Courses <br>
+									Applied For
+								</td>
+								<td>
+									<input type="checkbox" id="BCA" name="qualification">
+									<label for="BCA">BCA (Bachelor of Computer Applications)</label><br>
+									<input type="checkbox" id="B.com" name="qualification">
+									<label for="B.com">B.com (Bachelor of Computers)</label><br>
+									<input type="checkbox" id="B.Sc" name="qualification">
+									<label for="B.Sc">B.Sc (Bachelor of Science</label><br>
+									<input type="checkbox" id="BA" name="qualification">
+									<label for="BA">BA (Bachelor of Arts)</label><br>
+									<input type="checkbox" id="MCA" name="qualification">
+									<label for="MCA">MCA (Master of Computer Application)</label><br>
+									<input type="checkbox" id="M.Com" name="qualification">
+									<label for="M.Com">M.Com (Masters of Computers)</label><br>
+									<input type="checkbox" id="M.sc" name="qualification">
+									<label for="M.sc">M.sc (Master of Science)</label><br>
+									<input type="checkbox" id="MA" name="qualification">
+									<label for="MA">MA (Master of Arts)</label><br>
+								</td>
+							</tr>
+							<tr>
+								<td colspan="2"  style="text-align:center;">
+								 <input type="Submit" value="Submit">
+								 <input type="Reset" value="reset">
+								</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</form>
+	</body>
+</html>
